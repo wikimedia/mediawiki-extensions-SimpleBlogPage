@@ -102,9 +102,10 @@ class AddBlogLinks implements
 		}
 		$user = $skinTemplate->getUser();
 		$overviewSpecial = $this->spf->getPage( 'Blogs' );
+		// Special:Blogs/me redirects to the current user's blog; keeps skin output identical for all users
 		$links['user-menu']['simpleblog_myblog'] = [
 			'id' => 'pt-simpleblog_myblog',
-			'href' => $overviewSpecial->getPageTitle( 'User_blog:' . $user->getName() )->getLocalURL(),
+			'href' => $overviewSpecial->getPageTitle( 'me' )->getLocalURL(),
 			'text' => $skinTemplate->msg( 'simpleblogpage-user-blogoverview-label' )->plain(),
 			'position' => 300,
 		];

@@ -48,7 +48,7 @@ class HandleNonExistingBlogPages implements BeforeDisplayNoArticleTextHook {
 					new ContentParseParams( $article->getPage() ),
 					$po
 				);
-				$article->getContext()->getOutput()->addParserOutput( $po );
+				$article->getContext()->getOutput()->addParserOutput( $po, $article->getParserOptions() );
 				return false;
 			}
 			return false;

@@ -33,6 +33,12 @@ class Blogs extends IncludableSpecialPage {
 	 */
 	public function execute( $subPage ) {
 		parent::execute( $subPage );
+		if ( $subPage === 'me' ) {
+			$this->getOutput()->redirect(
+				$this->getPageTitle( 'User_blog:' . $this->getUser()->getName() )->getFullURL()
+			);
+			return;
+		}
 		$root = null;
 		$rootType = null;
 		$forcedBlog = null;

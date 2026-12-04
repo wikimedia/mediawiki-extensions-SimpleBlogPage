@@ -184,7 +184,7 @@ class BlogFactoryTest extends TestCase {
 	/**
 	 * @return array[]
 	 */
-	public function provideTargetTitles(): array {
+	public static function provideTargetTitles(): array {
 		return [
 			'root' => [
 				Title::newFromText( 'Blog:Root' ),
@@ -211,7 +211,7 @@ class BlogFactoryTest extends TestCase {
 	/**
 	 * @return array[]
 	 */
-	public function provideRetrievalData(): array {
+	public static function provideRetrievalData(): array {
 		return [
 			'invalid-ns' => [
 				'ns' => NS_MAIN,
@@ -234,7 +234,7 @@ class BlogFactoryTest extends TestCase {
 	/**
 	 * @return array
 	 */
-	public function provideIsAllowed(): array {
+	public static function provideIsAllowed(): array {
 		return [
 			'not-allowed' => [ 'allowed' => false ],
 			'allowed' => [ 'allowed' => true ],

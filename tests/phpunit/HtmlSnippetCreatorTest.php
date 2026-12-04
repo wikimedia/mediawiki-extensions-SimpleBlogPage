@@ -34,7 +34,7 @@ class HtmlSnippetCreatorTest extends TestCase {
 		$this->assertSame( $shouldHaveMore, $creator->hasMore() );
 	}
 
-	public function provideData(): array {
+	public static function provideData(): array {
 		return [
 			'shortHtml' => [
 				'<p>hello</p>',

@@ -39,8 +39,8 @@
 	"simpleblogpage-create-blog-own": "My user blog",
 	"simpleblogpage-error-non-existing-root-page": "Requested blog does not exist yet, be the first one to post!",
 	"simpleblogpage-no-posts": "No blog entries yet. Start by creating the first one!",
-	"simpleblogpage-config-mainlinks-blog-label": "Show entrypoint \"Blog\"",
-	"simpleblogpage-config-mainlinks-blog-help": "Show entrypoint \"Blog\" link in the left navigation",
+	"simpleblogpage-config-mainlinks-blog-label": "Show entrypoint \"Blogs\"",
+	"simpleblogpage-config-mainlinks-blog-help": "Show entrypoint \"Blogs\" link in the left navigation",
 	"simpleblogpage-entrypoints-action-blog-label": "Create blog post",
 	"bs-extendedsearch-search-center-filter-document-type-blog_post-label": "Blog post",
 	"bs-extendedsearch-search-center-filter-document-type-blog_root-label": "User blog"

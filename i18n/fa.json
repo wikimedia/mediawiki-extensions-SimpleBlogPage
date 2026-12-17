@@ -1,9 +1,11 @@
 {
 	"@metadata": {
 		"authors": [
-			"Jeeputer"
+			"Jeeputer",
+			"LProfo"
 		]
 	},
 	"simpleblogpage-filter-all": "همه",
-	"simpleblogpage-create-dialog-button-cancel": "لغو"
+	"simpleblogpage-create-dialog-button-cancel": "لغو",
+	"simpleblogpage-watch": "پیگیری این فرسته"
 }

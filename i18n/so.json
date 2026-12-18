@@ -37,8 +37,8 @@
 	"simpleblogpage-create-blog-own": "Balooggayga isticmaale",
 	"simpleblogpage-error-non-existing-root-page": "Baloogga la codsaday weli ma jiro, noqo qofka ugu horreeya ee wax ku qora!",
 	"simpleblogpage-no-posts": "Weli ma jiraan qoraallo baloog ah. Ku bilow adigoo abuuraya kan ugu horreeya!",
-	"simpleblogpage-config-mainlinks-blog-label": "Muuji barta laga galo \"Baloog\"",
-	"simpleblogpage-config-mainlinks-blog-help": "Muuji isku xirka barta laga galo \"Baloog\" ee hagidda bidixda",
+	"simpleblogpage-config-mainlinks-blog-label": "Muuji barta laga galo \"Baloogyada\"",
+	"simpleblogpage-config-mainlinks-blog-help": "Muuji isku xirka barta laga galo \"Baloogyada\" ee hagidda bidixda",
 	"simpleblogpage-entrypoints-action-blog-label": "Abuur qoraal baloog",
 	"bs-extendedsearch-search-center-filter-document-type-blog_post-label": "Qoraal baloog",
 	"bs-extendedsearch-search-center-filter-document-type-blog_root-label": "Balooga isticmaalaha"

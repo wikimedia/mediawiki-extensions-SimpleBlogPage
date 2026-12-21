@@ -1,8 +1,46 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"bs-extendedsearch-search-center-filter-document-type-blog_post-label": "بلاگ پوسٹ"
+	"simpleblogpage-desc": "تبصرے تے ووٹ خصوصیات نال بلاگنگ نظام تے [[Special:ArticlesHome|بلاگ پوسٹس دی تندیر کیتے ہک خاص ورقہ]]",
+	"blogs": "سارے بلاگ پوسٹ",
+	"right-createblogpost": "نویں بلاگ پوسٹس بݨاؤ",
+	"action-createblogpost": "نویں بلاگ پوسٹس بݨاؤ",
+	"simpleblogpage-editor-blog-select": "بلاگ",
+	"simpleblogpage-editor-blog-select-new": "جیڑھا بلاگ تساں چݨیا او ہالے موجود کائنی۔ جݙاں تساں پوسٹ محفوظ کریسو تاں او بݨایا ویسی۔",
+	"simpleblogpage-editor-title": "بلاگ پوسٹ عنوان",
+	"simpleblogpage-editor-title-exists": "ایں عنوان نال بلاگ پوسٹ پہلے ای موجود ہے۔ مہربانی کر کے کوئی ٻیا عنوان چݨو۔",
+	"simpleblogpage-create-entry": "نویں بلاگ پوسٹ بݨاؤ",
+	"simpleblogpage-filter-all": "سارے",
+	"simpleblogpage-error-invalid-content": "منگیے ورقے دا مواد بلاگ پوسٹ کائنی",
+	"simpleblogpage-error-invalid-target-page": "ورقہ درست بلاگ پوسٹ ورقہ کائنی",
+	"simpleblogpage-error-invalid-root-page": "منگیا ورقہ درست بلاگ ورقہ کائنی",
+	"simpleblogpage-create-root-summary": "بنیادی بلاگ ورقہ بݨایا ڳیا",
+	"simpleblogpage-edit-summary": "بلاگ پوسٹ ترمیم تھئی",
+	"simpleblogpage-error-rendering-failed": "بلاگ پوسٹ پیش کرݨ وچ ناکامی",
+	"simpleblogpage-filter-root": "بلاگ قسم فلٹر",
+	"simpleblogpage-readmore": "مزید پڑھو",
+	"simpleblogpage-no-blog-no-create": "اے بلاگ موجود کائنی",
+	"simpleblogpage-articles-home-links": "بلاگز",
+	"simpleblogpage-create-label": "نویں بلاگ پوسٹ",
+	"simpleblogpage-create-dialog-button-submit": "بݨاؤ",
+	"simpleblogpage-create-dialog-button-cancel": "منسوخ کرو",
+	"simpleblogpage-blog-type-general": "عام",
+	"simpleblogpage-filter-section-global": "بلاگز",
+	"simpleblogpage-filter-section-user": "ورتݨ آلا بلاگز",
+	"simpleblogpage-user-blogoverview-label": "میݙا بلاگ",
+	"simpleblogpage-unwatch": "ایں پوسٹ کوں ݙیکھݨ بند کرو",
+	"simpleblogpage-watch": "ایں پوسٹ کوں ݙیکھو",
+	"simpleblogpage-blog-type-user": "ورتݨ آلا بلاگ",
+	"simpleblogpage-create-blog-own": "میݙا ورتݨ آلا بلاگ",
+	"simpleblogpage-error-non-existing-root-page": "منگیا بلاگ ہالے موجود کائنی، پوسٹ کرݨ آلے پہلے بݨو!",
+	"simpleblogpage-no-posts": "ہالے کوئی بلاگ پوسٹ کائنی۔ پہلی بݨا کے شروع کرو!",
+	"simpleblogpage-config-mainlinks-blog-label": "داخلہ نقطہ \"Blogs\" ݙکھاؤ",
+	"simpleblogpage-config-mainlinks-blog-help": "کھٻی نیویگیشن وچ داخلہ نقطہ \"Blogs\" لنک ݙکھاؤ",
+	"simpleblogpage-entrypoints-action-blog-label": "بلاگ پوسٹ بݨاؤ",
+	"bs-extendedsearch-search-center-filter-document-type-blog_post-label": "بلاگ پوسٹ",
+	"bs-extendedsearch-search-center-filter-document-type-blog_root-label": "ورتن آلا بلاگ"
 }

@@ -5,7 +5,6 @@
 			"Tauqeerkhansurani"
 		]
 	},
-	"bs-extendedsearch-search-center-filter-document-type-blog_post-label": "بلاگ پوسٹ",
 	"simpleblogpage-desc": "تبصرے تے ووٹ خصوصیات نال بلاگنگ نظام تے [[Special:ArticlesHome|بلاگ پوسٹس دی تندیر کیتے ہک خاص ورقہ]]",
 	"blogs": "سارے بلاگ پوسٹ",
 	"right-createblogpost": "نویں بلاگ پوسٹس بݨاؤ",
@@ -42,5 +41,6 @@
 	"simpleblogpage-config-mainlinks-blog-label": "داخلہ نقطہ \"Blogs\" ݙکھاؤ",
 	"simpleblogpage-config-mainlinks-blog-help": "کھٻی نیویگیشن وچ داخلہ نقطہ \"Blogs\" لنک ݙکھاؤ",
 	"simpleblogpage-entrypoints-action-blog-label": "بلاگ پوسٹ بݨاؤ",
+	"bs-extendedsearch-search-center-filter-document-type-blog_post-label": "بلاگ پوسٹ",
 	"bs-extendedsearch-search-center-filter-document-type-blog_root-label": "ورتن آلا بلاگ"
 }
